@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Daily Budget Planner</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      overflow-x: hidden;
+      width: 100%;
+    }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      margin: 0;
+      padding: 16px 12px;
+      line-height: 1.65;
+    }
+    .card {
+      max-width: 760px;
+      width: 100%;
+      margin: 0 auto;
+      background: #1e293b;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 18px;
+      padding: 22px 18px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+      overflow-wrap: break-word;
+      word-wrap: break-word;
+    }
+    h1 { font-size: 1.45rem; margin: 0 0 6px; color: #f8fafc; }
+    h2 { font-size: 1.05rem; margin: 20px 0 8px; color: #38bdf8; }
+    p, li { color: #cbd5e1; font-size: 0.92rem; }
+    ul { padding-left: 18px; }
+    code {
+      overflow-wrap: anywhere;
+      word-break: break-word;
+      background: rgba(15, 23, 42, 0.6);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.85em;
+    }
+    .meta { font-size: 0.82rem; color: #94a3b8; margin-bottom: 16px; }
+    a { color: #38bdf8; text-decoration: none; overflow-wrap: anywhere; }
+    a:hover { text-decoration: underline; }
+    .footer { margin-top: 24px; padding-top: 14px; border-top: 1px solid rgba(148, 163, 184, 0.2); font-size: 0.85rem; color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Privacy Policy — Daily Budget Planner</h1>
+    <div class="meta">Last updated: December 3, 2026 • Developer: Ajay Renu Garg</div>
+
+    <p><strong>Daily Budget Planner</strong> is a privacy-first personal finance application. We do not operate any backend server, and we do not collect, sell, rent, or share your personal or financial data with any third party.</p>
+
+    <h2>1. Local Data Storage</h2>
+    <p>All transactions, budgets, savings goals, bill reminders, receipt images, and preferences are stored locally on your own device using your browser's <code>IndexedDB</code> and <code>localStorage</code>.</p>
+
+    <h2>2. Optional Google Drive Backup</h2>
+    <p>If you choose to connect your Google account for cloud backup, the app requests only the minimum required Google OAuth scopes:</p>
+    <ul>
+      <li><code>https://www.googleapis.com/auth/drive.file</code> — Used strictly to create your dedicated backup folder (<code>Daily Budget Planner Backups</code>) and save, list, restore, or delete backup files created by this app. The app cannot access any other files in your Google Drive.</li>
+      <li><code>https://www.googleapis.com/auth/userinfo.email</code> — Used only to display your connected Google email address inside the Backup &amp; Restore screen.</li>
+    </ul>
+    <p>Your Google access token stays only on your device and is never transmitted to any developer server.</p>
+
+    <h2>3. Data Deletion &amp; Control</h2>
+    <ul>
+      <li>You can clear all local app data anytime using the <strong>Clear All Data</strong> button inside the app.</li>
+      <li>You can disconnect Google Drive anytime from <strong>Backup &amp; Restore</strong> or revoke access in your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account Permissions</a>.</li>
+    </ul>
+
+    <h2>4. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, please contact: <a href="mailto:Coolgarg81@gmail.com">Coolgarg81@gmail.com</a></p>
+
+    <div class="footer">
+      <a href="./">← Back to Daily Budget Planner</a>
+    </div>
+  </div>
+</body>
+</html>
